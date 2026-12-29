@@ -12,8 +12,8 @@ Import-graph test selection for JS/TS and Python. One zero-dependency file, a Gi
 
 </div>
 
-> Want all 5 rule sets (CLAUDE.md for Claude Code/Codex/Cursor), .env Read protection (settings.json), 15 one-job prompts, and a 10-minute install in one folder?<br>
-> Guides: [ccpackbyneil.vercel.app](https://ccpackbyneil.vercel.app/) · Pack ($12): [neilxbt.gumroad.com/l/claude-code-setup-pack](https://neilxbt.gumroad.com/l/claude-code-setup-pack)
+> **Free Browser Tool:** Build a safe Claude Code `settings.json` in 10 seconds, auto-fix broken configs, or X-ray `.jsonl` session logs for token bloat (100% client-side, zero uploads): [Agent Doctor by Neil](https://agentdoctor.vercel.app/)<br>
+> Guide: [Claude Code `settings.json` Fixer & Generator](https://agentdoctor.vercel.app/claude-code-settings-json-fixer.html) · Notes: [neilxbt.substack.com](https://neilxbt.substack.com/)
 
 ## In CI
 
